@@ -1,7 +1,7 @@
 window.COURSE_CATALOG = {
   "schemaVersion": 1,
   "title": "Azure勉強会2026",
-  "version": "20261221-media-3",
+  "version": "20261221-media-4",
   "home": "はじめに開く.html",
   "lessons": [
     {
@@ -1305,18 +1305,23 @@ window.COURSE_CATALOG = {
           "label": "簡易動画解説",
           "durationSeconds": 488.548,
           "bytes": 6488551
+        },
+        "radio": {
+          "id": "radio-12-20261221",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1234.559,
+          "bytes": 10303027
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 141,
-        "audio": 1,
+        "audio": 2,
         "video": 1
       },
       "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。",
-      "mediaStatus": {
-        "radio": "この回のラジオ風解説は追加準備中です"
-      }
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-13",
