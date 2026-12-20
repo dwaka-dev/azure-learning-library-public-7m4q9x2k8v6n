@@ -1,7 +1,7 @@
 window.COURSE_CATALOG = {
   "schemaVersion": 1,
   "title": "Azure勉強会2026",
-  "version": "20261211-pending-reviewed-1",
+  "version": "20261220-narration-1",
   "home": "はじめに開く.html",
   "lessons": [
     {
@@ -43,11 +43,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第01回_Azureとは何か_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-01-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2685.449,
+          "bytes": 19184876,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 12,
         "supplement": 0,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義12ページ・講師原稿を収録。"
@@ -112,11 +122,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第02回_Azureの構成単位を理解する_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-02-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3148.781,
+          "bytes": 22287521,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 14,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       }
     },
@@ -127,14 +147,24 @@ window.COURSE_CATALOG = {
       "ready": true,
       "entry": "lessons/第03回/閲覧.html",
       "version": "20261210-light-1",
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-03-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2966.837,
+          "bytes": 21220667,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 23,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
-      "summary": "VNet・Subnet・NSG・ルートテーブルの関係を、資料・原稿・音声・動画から学び直す。",
+      "summary": "VNet・Subnet・NSG・ルートテーブルの関係を、資料・原稿・音声から学び直す。",
       "externalNotebook": {
         "label": "Gemini Notebook ↗",
         "url": ""
@@ -284,11 +314,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第04回_VMとサーバの考え方_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-04-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3189.416,
+          "bytes": 22769170,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 25,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -360,11 +400,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第05回_認証とMicrosoftEntraID_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-05-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3470.69,
+          "bytes": 24550550,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 23,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -448,11 +498,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第06回_ストレージとデータ管理_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-06-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3662.298,
+          "bytes": 25921615,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 33,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -520,11 +580,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第07回_監視と運用_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-07-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3058.256,
+          "bytes": 21719354,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 18,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -595,11 +665,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第08回_セキュリティ入門_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-08-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3061.569,
+          "bytes": 21612222,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 19,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -669,11 +749,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第09回_オンプレ接続とハイブリッド構成_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-09-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 3301.851,
+          "bytes": 23694716,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 21,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -759,11 +849,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第10回_コストSLAガバナンス_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-10-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2746.139,
+          "bytes": 19693557,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 15,
         "supplement": 35,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -815,11 +915,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第11回_Azure構成を実務目線で読み解く_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-11-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2206.118,
+          "bytes": 15696950,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 0,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -1014,11 +1124,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第12回_総復習および模擬試験の進め方_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-12-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2092.489,
+          "bytes": 15151529,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 14,
         "supplement": 141,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。"
@@ -1117,11 +1237,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第13回_AzureDB入門_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-13-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2782.401,
+          "bytes": 20331438,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 20,
         "supplement": 16,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。"
@@ -1224,11 +1354,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第14回_管理デプロイ系ツール_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-14-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2347.381,
+          "bytes": 17154208,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 22,
         "supplement": 43,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
@@ -1315,11 +1455,21 @@ window.COURSE_CATALOG = {
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第15回_AzureCompute入門_完成版.md"
       },
-      "media": {},
+      "media": {
+        "narration": {
+          "id": "narration-15-20261220",
+          "file": "assets/audio/講師原稿読み上げ.m4a",
+          "label": "講師原稿読み上げ（全文・標準速度）",
+          "durationSeconds": 2612.906,
+          "bytes": 19066875,
+          "voice": "Microsoft Haruka",
+          "baseRate": 1
+        }
+      },
       "counts": {
         "lecture": 22,
         "supplement": 0,
-        "audio": 0,
+        "audio": 1,
         "video": 0
       },
       "summary": "講義・原稿を収録。存在する補足資料を参照できます。"

@@ -51,7 +51,7 @@ const audioStates=new Map();let audioRole='narration';
 function audioMeta(){return lesson.media[audioRole];}
 function audioState(role=audioRole){const meta=lesson.media[role];if(!audioStates.has(meta.id))audioStates.set(meta.id,{time:0,rate:1,volume:1,url:null,name:meta.label});return audioStates.get(meta.id);}
 function rememberAudio(){if($('audio').readyState>=1){const s=audioState();s.time=$('audio').currentTime;s.rate=$('audio').playbackRate;s.volume=$('audio').volume;}}
-function selectAudio(role,force=false){if(role===audioRole&&$('audio').getAttribute('src')&&!force)return;rememberAudio();$('audio').pause();$('video').pause();audioRole=role;const s=audioState();$('narrationButton').setAttribute('aria-pressed',role==='narration');$('radioButton').setAttribute('aria-pressed',role==='radio');$('speed').value=String(s.rate);$('audioStatus').textContent=s.name+'を読み込み中…';$('audio').src=s.url||mediaPath(audioMeta());$('audio').load();}
+function selectAudio(role,force=false){if(!lesson.media[role])return;if(role===audioRole&&$('audio').getAttribute('src')&&!force)return;rememberAudio();$('audio').pause();$('video').pause();audioRole=role;const s=audioState();$('narrationButton').setAttribute('aria-pressed',role==='narration');$('radioButton').setAttribute('aria-pressed',role==='radio');$('speed').value=String(s.rate);$('audioStatus').textContent=s.name+' ／ '+Math.floor((audioMeta().durationSeconds||0)/60)+'分（再生ボタンで開始）';$('audio').src=s.url||mediaPath(audioMeta());$('audio').load();}
 function setupAudio(){
  if(!lesson.media.narration)return;
  $('narrationButton').onclick=()=>selectAudio('narration');$('radioButton').onclick=()=>selectAudio('radio');
@@ -112,6 +112,7 @@ for(const type of ['timeupdate','loadedmetadata','durationchange','ratechange','
 syncPresentationExtras();queuePresentationAudioLayout();
 for(const type of ['pointerup','pointercancel'])document.addEventListener(type,()=>{if(presentationSeeking){presentationSeeking=false;syncPresentationExtras();}});
 function disableMedia(ids){for(const id of ids){const e=$(id);if(!e)continue;e.disabled=true;e.setAttribute('aria-disabled','true');e.title='この版には収録していません';}}
+if(!lesson.media.radio)disableMedia(['radioButton']);
 if(!lesson.media.video)disableMedia(['videoButton','videoTab','videoDefault','videoFile','videoSpeed']);
 if(!lesson.media.narration){disableMedia(['narrationButton','radioButton','audioFile','audioDefault','speed','presentAudioToggle','presentAudioPopupToggle','presentAudioMore','presentAudioSeek','presentAudioRate']);$('audio').removeAttribute('controls');$('audioStatus').textContent='この版には音声を収録していません';}
 
