@@ -1,5 +1,10 @@
 'use strict';
 const C=window.COURSE_CATALOG;const $=id=>document.getElementById(id);let onlyReady=false;
+const narrationCount=C.lessons.filter(l=>l.media?.narration).length;
+const radioCount=C.lessons.filter(l=>l.media?.radio).length;
+const videoCount=C.lessons.filter(l=>l.media?.video).length;
+if($('audioAvailability'))$('audioAvailability').textContent='読み上げ'+narrationCount+'回／ラジオ'+radioCount+'回';
+if($('videoAvailability'))$('videoAvailability').textContent=videoCount+'回収録済み';
 const registeredKeywordCount=C.lessons.reduce((sum,l)=>sum+(l.searchIndex?.keywords?.length||0),0);
 const searchLabel='関連キーワードで探す（登録'+registeredKeywordCount.toLocaleString('ja-JP')+'項目）';
 $('search').placeholder=searchLabel;$('search').setAttribute('aria-label',searchLabel);

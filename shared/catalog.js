@@ -1,7 +1,7 @@
 window.COURSE_CATALOG = {
   "schemaVersion": 1,
   "title": "Azure勉強会2026",
-  "version": "20261220-narration-1",
+  "version": "20261220-media-2",
   "home": "はじめに開く.html",
   "lessons": [
     {
@@ -52,15 +52,30 @@ window.COURSE_CATALOG = {
           "bytes": 19184876,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-01-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1032.452,
+          "bytes": 8585874
+        },
+        "video": {
+          "id": "video-01-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 397.967,
+          "bytes": 5500914
         }
       },
       "counts": {
         "lecture": 12,
         "supplement": 0,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義12ページ・講師原稿を収録。"
+      "summary": "講義12ページ・講師原稿を収録。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-02",
@@ -131,14 +146,29 @@ window.COURSE_CATALOG = {
           "bytes": 22287521,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-02-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1183.614,
+          "bytes": 9857480
+        },
+        "video": {
+          "id": "video-02-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 407.394,
+          "bytes": 5701393
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 14,
-        "audio": 1,
-        "video": 0
-      }
+        "audio": 2,
+        "video": 1
+      },
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-03",
@@ -156,13 +186,20 @@ window.COURSE_CATALOG = {
           "bytes": 21220667,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "video": {
+          "id": "video-03-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 425.39,
+          "bytes": 6266228
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 23,
         "audio": 1,
-        "video": 0
+        "video": 1
       },
       "summary": "VNet・Subnet・NSG・ルートテーブルの関係を、資料・原稿・音声から学び直す。",
       "externalNotebook": {
@@ -243,6 +280,9 @@ window.COURSE_CATALOG = {
         ],
         "basis": "教育内容の関連用語・講師原稿の小見出し・実収録の講義／補足資料タイトル・別表記",
         "manuscript": "40_講師原稿_第03回_Azureネットワーク入門_完成版.md"
+      },
+      "mediaStatus": {
+        "radio": "この回のラジオ風解説は追加準備中です"
       }
     },
     {
@@ -323,15 +363,30 @@ window.COURSE_CATALOG = {
           "bytes": 22769170,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-04-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1002.336,
+          "bytes": 8351280
+        },
+        "video": {
+          "id": "video-04-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 407.673,
+          "bytes": 5627313
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 25,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-05",
@@ -409,15 +464,30 @@ window.COURSE_CATALOG = {
           "bytes": 24550550,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-05-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1144.79,
+          "bytes": 9527557
+        },
+        "video": {
+          "id": "video-05-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 440.111,
+          "bytes": 6060700
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 23,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-06",
@@ -507,15 +577,30 @@ window.COURSE_CATALOG = {
           "bytes": 25921615,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-06-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1063.056,
+          "bytes": 8851785
+        },
+        "video": {
+          "id": "video-06-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 412.688,
+          "bytes": 5722942
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 33,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-07",
@@ -589,15 +674,30 @@ window.COURSE_CATALOG = {
           "bytes": 21719354,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-07-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1369.815,
+          "bytes": 11399601
+        },
+        "video": {
+          "id": "video-07-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 552.705,
+          "bytes": 7460281
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 18,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-08",
@@ -674,15 +774,25 @@ window.COURSE_CATALOG = {
           "bytes": 21612222,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-08-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 902.327,
+          "bytes": 7514540
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 19,
-        "audio": 1,
+        "audio": 2,
         "video": 0
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {
+        "video": "この回の簡易動画解説は追加準備中です"
+      }
     },
     {
       "id": "azure-2026-09",
@@ -758,15 +868,30 @@ window.COURSE_CATALOG = {
           "bytes": 23694716,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-09-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1017.87,
+          "bytes": 8482840
+        },
+        "video": {
+          "id": "video-09-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 344.422,
+          "bytes": 4845523
         }
       },
       "counts": {
         "lecture": 14,
         "supplement": 21,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-10",
@@ -858,15 +983,30 @@ window.COURSE_CATALOG = {
           "bytes": 19693557,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-10-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1226.989,
+          "bytes": 10212866
+        },
+        "video": {
+          "id": "video-10-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 533.084,
+          "bytes": 7204651
         }
       },
       "counts": {
         "lecture": 15,
         "supplement": 35,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-11",
@@ -932,7 +1072,11 @@ window.COURSE_CATALOG = {
         "audio": 1,
         "video": 0
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {
+        "radio": "この回のラジオ風解説は追加準備中です",
+        "video": "この回の簡易動画解説は追加準備中です"
+      }
     },
     {
       "id": "azure-2026-12",
@@ -1141,7 +1285,11 @@ window.COURSE_CATALOG = {
         "audio": 1,
         "video": 0
       },
-      "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。"
+      "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。",
+      "mediaStatus": {
+        "radio": "この回のラジオ風解説は追加準備中です",
+        "video": "この回の簡易動画解説は追加準備中です"
+      }
     },
     {
       "id": "azure-2026-13",
@@ -1246,15 +1394,30 @@ window.COURSE_CATALOG = {
           "bytes": 20331438,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-13-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1349.079,
+          "bytes": 11255316
+        },
+        "video": {
+          "id": "video-13-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 574.392,
+          "bytes": 7247963
         }
       },
       "counts": {
         "lecture": 20,
         "supplement": 16,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。"
+      "summary": "講義・補足・原稿を収録。原稿対応は確認中のため手動選択で参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-14",
@@ -1363,15 +1526,30 @@ window.COURSE_CATALOG = {
           "bytes": 17154208,
           "voice": "Microsoft Haruka",
           "baseRate": 1
+        },
+        "radio": {
+          "id": "radio-14-20261220",
+          "file": "assets/audio/ラジオ風解説.m4a",
+          "label": "ラジオ風解説",
+          "durationSeconds": 1196.176,
+          "bytes": 9944627
+        },
+        "video": {
+          "id": "video-14-20261220",
+          "file": "assets/video/簡易動画解説.mp4",
+          "label": "簡易動画解説",
+          "durationSeconds": 554.237,
+          "bytes": 7383990
         }
       },
       "counts": {
         "lecture": 22,
         "supplement": 43,
-        "audio": 1,
-        "video": 0
+        "audio": 2,
+        "video": 1
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {}
     },
     {
       "id": "azure-2026-15",
@@ -1472,7 +1650,11 @@ window.COURSE_CATALOG = {
         "audio": 1,
         "video": 0
       },
-      "summary": "講義・原稿を収録。存在する補足資料を参照できます。"
+      "summary": "講義・原稿を収録。存在する補足資料を参照できます。",
+      "mediaStatus": {
+        "radio": "この回のラジオ風解説は追加準備中です",
+        "video": "この回の簡易動画解説は追加準備中です"
+      }
     }
   ]
 };
