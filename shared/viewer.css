@@ -23,3 +23,14 @@ body:not(.present) .present-audio,.video-view .present-audio{display:none!import
 body.present .study-check-link{display:none}
 
 #supplementText{box-sizing:border-box;max-width:1100px;margin:auto;background:white;padding:28px;color:#172b3a;text-align:left;overflow:visible}#supplementText[hidden],#slide[hidden]{display:none!important}
+
+/* 公開版は登録済み媒体を利用。ファイル指定はfile:の詳細設定のみ。 */
+.local-media-options[hidden]{display:none!important}
+.local-media-options{font-size:11px;line-height:1.5;max-width:100%}
+.local-media-options summary{cursor:pointer;padding:5px 0;color:var(--muted)}
+.local-media-options>div{padding:6px;border:1px solid var(--line);border-radius:7px;background:#f6faf9;color:var(--ink)}
+.local-media-options p{font-size:10px;margin:7px 0 0;overflow-wrap:anywhere}
+.video-settings .local-media-options{flex-basis:100%;order:10}
+.video-settings .local-media-options summary{color:#c2dbe6}
+.audio-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px;margin-top:5px}
+.audio-actions .audio-reset{font-size:11px;padding:5px 8px}

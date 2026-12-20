@@ -32,13 +32,13 @@ function go(i){if(videoMode){videoMode=false;$('video').pause();}if(!Number.isIn
 $('mainButton').onclick=()=>switchKind('main');$('extraButton').onclick=()=>switchKind('extra');
 function switchKind(k){if(!D[k]?.pages.length)return;videoMode=false;$('video').pause();kind=k;$('search').value='';render();}
 function applyZoom(){const z=$('zoom').value;const stage=$('stage');stage.className='stage '+(z==='fit'?'fit':z==='width'?'width':'zoom');$('slide').style.width=z==='fit'||z==='width'?'':Math.round((stage.clientWidth-36)*Number(z))+'px';}
-function loadDefaultVideo(){if(videoURL){URL.revokeObjectURL(videoURL);videoURL=null;}videoName=lesson.media.video?.label||'';$('videoStatus').textContent='同じフォルダの動画を読み込み中…';$('video').src=mediaPath(lesson.media.video);$('video').load();videoLoaded=true;}
+function loadDefaultVideo(){if(videoURL){URL.revokeObjectURL(videoURL);videoURL=null;}videoName=lesson.media.video?.label||'';$('videoFile').value='';$('videoStatus').textContent='登録された動画を読み込み中…';$('video').src=mediaPath(lesson.media.video);$('video').load();videoLoaded=true;}
 function showVideo(){if(!lesson.media.video)return;videoMode=true;$('audio').pause();if(!videoLoaded)loadDefaultVideo();render();}
 $('videoButton').onclick=showVideo;$('videoTab').onclick=showVideo;
 $('videoDefault').onclick=()=>{$('video').pause();loadDefaultVideo();};
-$('videoFile').onchange=()=>{const f=$('videoFile').files[0];if(!f)return;$('video').pause();const oldURL=videoURL;videoURL=URL.createObjectURL(f);videoName=f.name;$('video').src=videoURL;$('video').load();if(oldURL)URL.revokeObjectURL(oldURL);videoLoaded=true;$('videoStatus').textContent=f.name+'を読み込み中…';};
+$('videoFile').onchange=()=>{if(!isLocalFile)return;const f=$('videoFile').files[0];if(!f)return;$('video').pause();const oldURL=videoURL;videoURL=URL.createObjectURL(f);videoName=f.name;$('video').src=videoURL;$('video').load();if(oldURL)URL.revokeObjectURL(oldURL);videoLoaded=true;$('videoStatus').textContent=f.name+'を読み込み中…';};
 $('video').onloadedmetadata=()=>{$('video').playbackRate=Number($('videoSpeed').value);const seconds=Math.floor($('video').duration);const time=Number.isFinite(seconds)?`${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`:'';$('videoStatus').textContent=videoName+' ／ '+time+'（端末内で再生）';};
-$('video').onerror=()=>{$('videoStatus').textContent='動画を読み込めません。「動画を選択」から指定してください。再生できない場合は形式をご確認ください。';};
+$('video').onerror=()=>{$('videoStatus').textContent='動画を読み込めません。通信環境やファイルの配置を確認し、「動画を再読み込み」をお試しください。';};
 $('videoSpeed').onchange=()=>{$('video').playbackRate=Number($('videoSpeed').value);};
 $('video').onplay=()=>{$('audio').pause();};$('audio').onplay=()=>{$('video').pause();};
 $('mainTab').onclick=()=>switchKind('main');$('extraTab').onclick=()=>switchKind('extra');$('search').oninput=list;$('prev').onclick=()=>go(position[kind]-1);$('next').onclick=()=>go(position[kind]+1);$('pageNumber').onchange=()=>go(Number($('pageNumber').value)-1);$('zoom').onchange=applyZoom;window.addEventListener('resize',applyZoom);
@@ -47,19 +47,23 @@ $('libraryToggle').onclick=()=>{if(document.body.classList.contains('present'))r
 $('present').onclick=()=>{const on=document.body.classList.toggle('present');$('present').textContent=on?'閲覧モードに戻る':'発表モード';$('present').setAttribute('aria-pressed',on);$('libraryToggle').disabled=on;$('libraryToggle').title=on?'発表モードでは一覧切替を使用しません。閲覧モードに戻ると操作できます。':'';if(on&&audioRole!=='narration')selectAudio('narration');applyZoom();queuePresentationAudioLayout();};
 $('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch(e){toast('全画面にできませんでした。ブラウザのF11も利用できます。');}};document.addEventListener('fullscreenchange',()=>{$('fullscreen').textContent=document.fullscreenElement?'全画面を解除':'全画面';applyZoom();});
 $('info').onclick=()=>$('help').showModal();$('closeHelp').onclick=()=>$('help').close();
+const isLocalFile=window.location.protocol==='file:';
+$('audioLocalOptions').hidden=!isLocalFile||!lesson.media.narration;
+$('videoLocalOptions').hidden=!isLocalFile||!lesson.media.video;
 const audioStates=new Map();let audioRole='narration';
 function audioMeta(){return lesson.media[audioRole];}
 function audioState(role=audioRole){const meta=lesson.media[role];if(!audioStates.has(meta.id))audioStates.set(meta.id,{time:0,rate:1,volume:1,url:null,name:meta.label});return audioStates.get(meta.id);}
 function rememberAudio(){if($('audio').readyState>=1){const s=audioState();s.time=$('audio').currentTime;s.rate=$('audio').playbackRate;s.volume=$('audio').volume;}}
-function selectAudio(role,force=false){if(!lesson.media[role])return;if(role===audioRole&&$('audio').getAttribute('src')&&!force)return;rememberAudio();$('audio').pause();$('video').pause();audioRole=role;const s=audioState();$('narrationButton').setAttribute('aria-pressed',role==='narration');$('radioButton').setAttribute('aria-pressed',role==='radio');$('speed').value=String(s.rate);$('audioStatus').textContent=s.name+' ／ '+Math.floor((audioMeta().durationSeconds||0)/60)+'分（再生ボタンで開始）';$('audio').src=s.url||mediaPath(audioMeta());$('audio').load();}
+function selectAudio(role,force=false,remember=true){if(!lesson.media[role])return;if(role===audioRole&&$('audio').getAttribute('src')&&!force)return;if(remember)rememberAudio();$('audio').pause();$('video').pause();audioRole=role;const s=audioState();$('narrationButton').setAttribute('aria-pressed',role==='narration');$('radioButton').setAttribute('aria-pressed',role==='radio');$('speed').value=String(s.rate);$('audioStatus').textContent=s.name+' ／ '+Math.floor((audioMeta().durationSeconds||0)/60)+'分（再生ボタンで開始）';$('audio').src=s.url||mediaPath(audioMeta());$('audio').load();}
 function setupAudio(){
  if(!lesson.media.narration)return;
  $('narrationButton').onclick=()=>selectAudio('narration');$('radioButton').onclick=()=>selectAudio('radio');
  $('audio').onloadedmetadata=()=>{const s=audioState();$('audio').playbackRate=s.rate;$('audio').volume=s.volume;if(Number.isFinite($('audio').duration))$('audio').currentTime=Math.min(s.time,Math.max(0,$('audio').duration-.1));const n=Math.floor($('audio').duration);$('audioStatus').textContent=s.name+' ／ '+(Number.isFinite(n)?Math.floor(n/60)+'分'+String(n%60).padStart(2,'0')+'秒':'')+(s.url?'（手動選択）':'（教材に登録された音声）');};
- $('audioFile').onchange=()=>{const f=$('audioFile').files[0];if(!f)return;$('audio').pause();const s=audioState();if(s.url)URL.revokeObjectURL(s.url);s.url=URL.createObjectURL(f);s.name=audioMeta().label+'：'+f.name;s.time=0;$('audio').src=s.url;$('audio').load();};
- $('audioDefault').onclick=()=>{rememberAudio();$('audio').pause();const s=audioState();if(s.url)URL.revokeObjectURL(s.url);s.url=null;s.name=audioMeta().label;s.time=0;try{$('audio').currentTime=0;}catch(e){}selectAudio(audioRole,true);};
+ $('audioFile').onchange=()=>{if(!isLocalFile)return;const f=$('audioFile').files[0];if(!f)return;$('audio').pause();const s=audioState();if(s.url)URL.revokeObjectURL(s.url);s.url=URL.createObjectURL(f);s.name=audioMeta().label+'：'+f.name;s.time=0;$('audio').src=s.url;$('audio').load();};
+ $('audioStart').onclick=async()=>{if(!audioMeta())return;const a=$('audio');a.pause();audioState().time=0;try{a.currentTime=0;}catch(e){}try{await a.play();}catch(e){$('audioStatus').textContent='音声を再生できません。「音声を再読み込み」をお試しください。';}};
+ $('audioDefault').onclick=()=>{if(!audioMeta())return;rememberAudio();$('audio').pause();const s=audioState();if(s.url){URL.revokeObjectURL(s.url);s.time=0;}s.url=null;s.name=audioMeta().label;$('audioFile').value='';selectAudio(audioRole,true,false);};
  $('speed').onchange=()=>{audioState().rate=Number($('speed').value);$('audio').playbackRate=audioState().rate;};
- $('audio').onerror=()=>{$('audioStatus').textContent=audioMeta().label+'を読み込めません。「音声を選択」から指定してください。別の教材へ自動置換はしません。';};
+ $('audio').onerror=()=>{$('audioStatus').textContent=audioMeta().label+'を読み込めません。通信環境やファイルの配置を確認し、「音声を再読み込み」をお試しください。';};
  $('audio').onplay=()=>{$('video').pause();};selectAudio('narration',true);
 }
 
@@ -114,6 +118,6 @@ for(const type of ['pointerup','pointercancel'])document.addEventListener(type,(
 function disableMedia(ids){for(const id of ids){const e=$(id);if(!e)continue;e.disabled=true;e.setAttribute('aria-disabled','true');e.title='この版には収録していません';}}
 if(!lesson.media.radio){disableMedia(['radioButton']);$('radioButton').title=lesson.mediaStatus?.radio||'この回のラジオ風解説は追加準備中です';}
 if(!lesson.media.video){disableMedia(['videoButton','videoTab','videoDefault','videoFile','videoSpeed']);for(const id of ['videoButton','videoTab'])$(id).title=lesson.mediaStatus?.video||'この回の動画は追加準備中です';}
-if(!lesson.media.narration){disableMedia(['narrationButton','radioButton','audioFile','audioDefault','speed','presentAudioToggle','presentAudioPopupToggle','presentAudioMore','presentAudioSeek','presentAudioRate']);$('audio').removeAttribute('controls');$('audioStatus').textContent='この版には音声を収録していません';}
+if(!lesson.media.narration){disableMedia(['narrationButton','radioButton','audioFile','audioStart','audioDefault','speed','presentAudioToggle','presentAudioPopupToggle','presentAudioMore','presentAudioSeek','presentAudioRate']);$('audio').removeAttribute('controls');$('audioStatus').textContent='この版には音声を収録していません';}
 
 if(!D.extra.pages.length){disableMedia(['extraButton','extraTab']);for(const id of ['extraButton','extraTab'])$(id).title='この回の補足資料は未収録です';}
