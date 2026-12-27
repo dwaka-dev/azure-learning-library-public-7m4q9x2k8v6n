@@ -12,6 +12,6 @@
 @media print{.zoom-open .slide{max-height:none;width:100%;height:auto}.zoom-open{width:100%}.image-zoom{display:none!important}}
 
 /* Read the unchanged slide and its annotation side by side. */
-.reader{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.5fr);column-gap:28px;align-items:start}.page-heading{grid-column:1/-1;margin-bottom:0}.reader figure{min-width:0;margin:20px 0 0}.reader .zoom-open{margin-left:0;margin-right:auto}.reader figcaption{text-align:left}.reader .page-note{margin-top:20px}
+.reader{display:grid;grid-template-columns:minmax(0,min(72%,calc((100vh - var(--mast-height,80px) - 170px)*1.414141))) minmax(0,1fr);grid-template-columns:minmax(0,min(72%,calc((100svh - var(--mast-height,80px) - 170px)*1.414141))) minmax(0,1fr);column-gap:24px;align-items:start}.page-heading{grid-column:1/-1;margin-bottom:0}.reader figure{min-width:0;margin:20px 0 0}.reader .zoom-open{margin-left:0;margin-right:auto}.reader figcaption{text-align:left}.reader .page-note{margin-top:20px}
 @media(max-width:1000px){.reader{display:block}.reader .page-note{margin-top:20px}}
 @media print{.reader{display:block}.reader figure{margin:20px 0}.reader .page-note{margin-top:16px}}
